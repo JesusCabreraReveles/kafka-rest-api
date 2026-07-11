@@ -3,11 +3,11 @@ module github.com/JesusCabreraReveles/kafka-rest-api
 go 1.25
 
 require (
-	github.com/go-chi/chi/v5 v5.3.0
+	github.com/go-chi/chi/v5 v5.3.1
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/prometheus/client_golang v1.23.2
 	github.com/segmentio/kafka-go v0.4.51
-	github.com/swaggest/swgui v1.8.8
+	github.com/swaggest/swgui v1.8.9
 	gopkg.in/yaml.v3 v3.0.1
 )
 
